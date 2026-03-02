@@ -57,7 +57,11 @@ def process_skills():
 def create_sheets(number, context):
     """Записывает данные из словаря context в карточки и сохраняет их."""
     os.makedirs("charsheets\\", mode=0o777, exist_ok=True)
-    file_operations.render_template("charsheet.svg", "charsheets\\result-{}.svg".format(number), context)
+    file_operations.render_template(
+    	"charsheet.svg",
+    	"charsheets\\result-{}.svg".format(number),
+    	context,
+    )
 
 
 def main():
