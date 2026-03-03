@@ -54,8 +54,8 @@ def process_skills():
         runic_skills.append(skill)
 
 
-def create_sheets(number, context):
-    """Записывает данные из словаря context в карточки и сохраняет их."""
+def create_sheet(number, context):
+    """Записывает данные из словаря context в карточку и сохраняет её."""
     os.makedirs("charsheets\\", mode=0o777, exist_ok=True)
     file_operations.render_template(
     	"charsheet.svg",
@@ -81,7 +81,7 @@ def main():
             "skill_2": runic_skills[1],
             "skill_3": runic_skills[2],
         }
-        create_sheets(number, context)
+        create_sheet(number, context)
 
 
 if __name__ == "__main__":
